@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="author" content="Beyond the Pitch" />
+  <title>Bayer 04 Leverkusen Matchday Experience | Beyond the Pitch</title>
+  <meta name="description" content="Een wedstrijd van Bayer 04 Leverkusen in de BayArena (21 januari, 24 januari of 3 maart 2027), met een praatje van de club vooraf. Voor scholen, clubs, bedrijven en vriendengroepen. Vraag een offerte aan." />
+  <meta name="keywords" content="bayer leverkusen groepsreis, bayarena groep, bundesliga wedstrijd groep, voetbal duitsland groep, matchday experience, schoolreis voetbal duitsland, bedrijfsuitje bundesliga" />
+  <link rel="icon" href="/images/beyond-the-pitch-sport-culture-travel-logo.png" />
+  <link rel="canonical" href="https://travelbeyondthepitch.com/bayer-leverkusen/" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-6MT1EREBH1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-6MT1EREBH1');
+  </script>
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "uvqlcstnhp");
+  </script>
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Beyond the Pitch" />
+  <meta property="og:locale" content="nl_NL" />
+  <meta property="og:title" content="Bayer 04 Leverkusen Matchday Experience | Beyond the Pitch" />
+  <meta property="og:description" content="Niet alleen een kaartje: de club vertelt vooraf zelf het verhaal achter Bayer 04 Leverkusen, daarna beleef je de wedstrijd tussen de thuisfans." />
+  <meta property="og:url" content="https://travelbeyondthepitch.com/bayer-leverkusen/" />
+  <meta property="og:image" content="https://travelbeyondthepitch.com/bayer-leverkusen/bayer-leverkusen-matchday-hero.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Bayer 04 Leverkusen Matchday Experience | Beyond the Pitch" />
+  <meta name="twitter:description" content="Niet alleen een kaartje: de club vertelt vooraf zelf het verhaal achter Bayer 04 Leverkusen, daarna beleef je de wedstrijd tussen de thuisfans." />
+  <meta name="twitter:image" content="https://travelbeyondthepitch.com/bayer-leverkusen/bayer-leverkusen-matchday-hero.jpg" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Bayer 04 Leverkusen Matchday Experience",
+    "serviceType": "Groepsbeleving rond een wedstrijd van Bayer 04 Leverkusen",
+    "description": "Wedstrijdbezoek aan de BayArena in Leverkusen voor groepen, met een praatje van de club vooraf.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Beyond the Pitch",
+      "url": "https://travelbeyondthepitch.com",
+      "address": { "@type": "PostalAddress", "addressLocality": "'s-Hertogenbosch", "addressCountry": "NL" },
+      "sameAs": [
+        "https://www.instagram.com/travelbeyondthepitch/",
+        "https://www.tiktok.com/@travelbeyondthepitch",
+        "https://www.youtube.com/@travelbeyondthepitch"
+      ]
+    },
+    "areaServed": { "@type": "Country", "name": "Netherlands" },
+    "url": "https://travelbeyondthepitch.com/bayer-leverkusen/",
+    "inLanguage": "nl"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Voor wie is deze experience?", "acceptedAnswer": { "@type": "Answer", "text": "Voor alle soorten groepen: scholen, sportclubs, bedrijven en vriendengroepen." } },
+      { "@type": "Question", "name": "Welke wedstrijden zijn mogelijk?", "acceptedAnswer": { "@type": "Answer", "text": "Op dit moment: 21 januari 2027 tegen Red Bull Salzburg, 24 januari 2027 tegen SV Elversberg en 3 maart 2027 tegen TSG Hoffenheim. Nieuwe wedstrijden stemmen we af met de club." } },
+      { "@type": "Question", "name": "Wat kost het?", "acceptedAnswer": { "@type": "Answer", "text": "De prijs hangt af van de wedstrijd, de groepsgrootte en de leeftijd van de deelnemers. Je krijgt altijd een offerte op maat." } },
+      { "@type": "Question", "name": "Regelen jullie ook het vervoer?", "acceptedAnswer": { "@type": "Answer", "text": "Nee. Jullie regelen zelf het vervoer naar Leverkusen. Wij helpen graag met tips." } },
+      { "@type": "Question", "name": "Hebben jullie gegevens van alle deelnemers nodig?", "acceptedAnswer": { "@type": "Answer", "text": "Nee. We regelen alles via één contactpersoon van de groep." } }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+  /* Layout: BTP-huisstijl, zelfde opzet als de clinicpagina. */
+  :root {
+    --gold: #c9a227;
+    --gold-bright: #ffd700;
+    --black: #0a0a0a;
+    --dark: #111111;
+    --dark-panel: #181818;
+    --white: #ffffff;
+    --off-white: #f7f6f3;
+    --text-dark: #1a1a1a;
+    --text-mid: #444444;
+    --text-light: #777777;
+    --border-dark: #222222;
+    --border-light: rgba(0,0,0,0.08);
+    --font: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; font-family: var(--font); background: var(--dark); color: var(--white);
+    line-height: 1.6; -webkit-font-smoothing: antialiased; font-size: 16px;
+  }
+  body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 110; background: var(--black); }
+  a { color: inherit; }
+  img { max-width: 100%; display: block; }
+  h1, h2, h3 { margin: 0; text-wrap: balance; }
+  p { margin: 0; }
+  .wrap {
+    max-width: 1100px; margin: 0 auto;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+
+  /* Taal */
+  .lang-nl { display: none; }
+  body.lang-active-nl .lang-en { display: none; }
+  body.lang-active-nl .lang-nl { display: inline; }
+  .lang-toggle {
+    display: flex; align-items: center; gap: 2px;
+    border: 1px solid rgba(255,255,255,0.15); border-radius: 6px;
+    padding: 2px; background: rgba(255,255,255,0.03); width: max-content;
+  }
+  .lang-btn {
+    border: none; background: transparent; color: rgba(255,255,255,0.5);
+    font-size: 0.75rem; font-weight: 800; letter-spacing: 0.04em;
+    padding: 0.4rem 0.65rem; border-radius: 4px; cursor: pointer;
+    font-family: inherit; transition: all 0.15s;
+  }
+  .lang-btn.active { background: var(--gold-bright); color: #000; }
+  .lang-btn:hover:not(.active) { color: #fff; }
+
+  /* Header */
+  .header {
+    position: sticky; top: env(safe-area-inset-top, 0px); z-index: 100;
+    background: rgba(10,10,10,0.97); border-bottom: 1px solid var(--border-dark);
+  }
+  .header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; height: 64px; }
+  .logo { font-size: 1.2rem; font-weight: 900; letter-spacing: -0.02em; text-decoration: none; color: var(--white); }
+  .logo:hover { color: var(--gold-bright); }
+  .nav { display: flex; gap: 1.75rem; align-items: center; }
+  .nav-link { color: rgba(255,255,255,0.75); text-decoration: none; font-weight: 500; font-size: 0.9rem; transition: color 0.2s; }
+  .nav-link:hover { color: var(--white); }
+  .nav-link.active { color: var(--gold-bright); }
+  .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 0.5rem; background: none; border: none; }
+  .hamburger span { width: 24px; height: 2px; background: #fff; display: block; }
+  @media (max-width: 760px) { .nav { display: none; } .hamburger { display: flex; } }
+
+  .mobile-menu {
+    position: fixed; top: 0; right: -100%; width: 280px; max-width: 85vw; height: 100%;
+    background: var(--dark-panel); box-shadow: -4px 0 20px rgba(0,0,0,0.5);
+    transition: right 0.3s ease; z-index: 101; border-left: 1px solid var(--border-dark);
+    padding: calc(2rem + env(safe-area-inset-top, 0px)) max(2rem, env(safe-area-inset-right, 0px)) 2rem 2rem;
+  }
+  .mobile-menu.active { right: 0; }
+  .mobile-menu .close-row { display: flex; justify-content: flex-end; margin-bottom: 1.5rem; }
+  .mobile-menu .links { display: flex; flex-direction: column; gap: 1.25rem; }
+  .mobile-menu .nav-link { font-size: 1.05rem; }
+  .mobile-menu .close-btn span:nth-child(1) { transform: rotate(45deg) translateY(7px) translateX(0); transform-origin: center; }
+  .mobile-menu .close-btn span:nth-child(2) { opacity: 0; }
+  .mobile-menu .close-btn span:nth-child(3) { transform: rotate(-45deg) translateY(-7px); transform-origin: center; }
+  .mobile-menu .close-btn { display: flex; }
+  .mobile-overlay {
+    position: fixed; inset: 0; background: rgba(0,0,0,0.6);
+    opacity: 0; pointer-events: none; transition: opacity 0.3s; z-index: 100;
+  }
+  .mobile-overlay.active { opacity: 1; pointer-events: all; }
+
+  /* Shared */
+  .label {
+    display: block; font-size: 0.65rem; font-weight: 800; text-transform: uppercase;
+    letter-spacing: 0.22em; color: rgba(255,255,255,0.4); margin-bottom: 1rem;
+  }
+  .zone-white .label { color: rgba(0,0,0,0.4); }
+  .divider { width: 40px; height: 3px; border-radius: 2px; background: var(--gold-bright); margin-top: 1rem; }
+  .zone-white .divider { background: var(--gold); }
+  .h2 { font-size: clamp(2rem, 4vw, 3rem); font-weight: 900; letter-spacing: -0.04em; line-height: 1.05; }
+  section { padding-block: 5rem; }
+  .zone-white { background: var(--white); color: var(--text-dark); }
+
+  .btn-gold, .btn-outline {
+    display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.95rem 2rem;
+    border-radius: 8px; font-weight: 700; font-size: 0.95rem; text-decoration: none;
+    transition: transform 0.2s, background 0.2s, border-color 0.2s, box-shadow 0.2s;
+  }
+  .btn-gold { background: var(--gold-bright); color: #000; }
+  .btn-gold:hover { background: #ffed4e; transform: translateY(-2px); box-shadow: 0 8px 20px rgba(255,215,0,0.3); }
+  .btn-outline { border: 2px solid rgba(255,255,255,0.2); color: var(--white); }
+  .btn-outline:hover { border-color: rgba(255,255,255,0.6); }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--gold-bright); outline-offset: 3px; }
+
+  /* Hero */
+  .hero {
+    position: relative; padding-block: 8rem 4rem;
+    background-color: var(--dark);
+    background-image: linear-gradient(90deg, rgba(10,10,10,0.85) 0%, rgba(10,10,10,0.55) 60%, rgba(10,10,10,0.35) 100%), linear-gradient(180deg, transparent 60%, var(--dark) 100%), url('bayer-leverkusen-matchday-hero.jpg');
+    background-size: cover; background-position: center 50%;
+  }
+  .hero h1 {
+    font-size: clamp(2.3rem, 5.4vw, 4.2rem); font-weight: 900; letter-spacing: -0.045em; line-height: 1.02;
+    max-width: 16ch; text-shadow: 0 2px 24px rgba(0,0,0,0.45);
+  }
+  .hero h1 em { font-style: normal; color: var(--gold-bright); }
+  .hero .lead {
+    margin-top: 2rem; max-width: 560px; font-size: 1.08rem; line-height: 1.85;
+    color: rgba(255,255,255,0.86); text-shadow: 0 1px 12px rgba(0,0,0,0.5);
+  }
+  .actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2rem; }
+
+  .strip {
+    margin-top: 3.5rem; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1px; background: var(--border-dark); border: 1px solid var(--border-dark);
+    border-radius: 12px; overflow: hidden;
+  }
+  .strip div { background: rgba(24,24,24,0.92); padding: 1.4rem 1.5rem; min-width: 0; }
+  .strip h4 {
+    margin: 0 0 0.35rem; font-size: 0.65rem; font-weight: 800; text-transform: uppercase;
+    letter-spacing: 0.12em; color: rgba(255,255,255,0.4);
+  }
+  .strip p { font-weight: 700; font-size: 0.98rem; line-height: 1.4; }
+  @media (max-width: 860px) { .strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 460px) { .strip { grid-template-columns: 1fr; } }
+
+  /* Meer dan een wedstrijd */
+  .intro { margin-top: 1.5rem; max-width: 640px; color: var(--text-mid); font-size: 1.05rem; line-height: 1.8; }
+  .included { list-style: none; padding: 0; margin: 2.5rem 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+  .included li { background: var(--off-white); border-radius: 12px; padding: 1.4rem 1.5rem; min-width: 0; }
+  .included strong { display: block; font-size: 1.02rem; margin-bottom: 0.3rem; }
+  .included .sub { display: block; font-size: 0.9rem; color: var(--text-mid); line-height: 1.6; }
+  @media (max-width: 760px) { .included { grid-template-columns: 1fr; } }
+  @media (max-width: 460px) { .included { grid-template-columns: 1fr; } }
+
+  /* Programma */
+  .steps { list-style: none; padding: 0; margin: 3rem 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; counter-reset: step; }
+  .steps li {
+    counter-increment: step; background: var(--dark-panel); border: 1px solid var(--border-dark);
+    border-radius: 14px; padding: 1.75rem; min-width: 0;
+  }
+  .steps li::before {
+    content: "Step " counter(step); display: block; font-size: 0.7rem; font-weight: 800; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--gold-bright); margin-bottom: 0.9rem;
+  }
+  body.lang-active-nl .steps li::before { content: "Stap " counter(step); }
+  .steps h3 { font-size: 1.2rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 0.6rem; }
+  .steps p { color: rgba(255,255,255,0.68); font-size: 0.95rem; line-height: 1.7; }
+  @media (max-width: 860px) { .steps { grid-template-columns: 1fr; } }
+
+  /* Wedstrijden */
+  .matches-title { margin-top: 3.5rem; font-size: 1.2rem; font-weight: 800; letter-spacing: -0.02em; }
+  .matches { list-style: none; padding: 0; margin: 1.25rem 0 0; border-top: 1px solid var(--border-dark); }
+  .matches li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.4rem 1.5rem; padding: 1.1rem 0; border-bottom: 1px solid var(--border-dark); }
+  .matches .date { min-width: 10rem; font-size: 0.8rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold-bright); }
+  .matches strong { font-size: 1.02rem; }
+  .matches-note { margin-top: 1rem; font-size: 0.9rem; color: rgba(255,255,255,0.55); }
+
+  /* FAQ */
+  .faq { margin-top: 2.5rem; border-top: 1px solid var(--border-light); }
+  details { border-bottom: 1px solid var(--border-light); }
+  summary {
+    list-style: none; cursor: pointer; padding: 1.3rem 0; font-weight: 700; font-size: 1.02rem;
+    display: flex; justify-content: space-between; gap: 1rem; color: var(--text-dark);
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; font-weight: 800; color: var(--gold); font-size: 1.3rem; line-height: 1; }
+  details[open] summary::after { content: "–"; }
+  summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+  details p { padding-bottom: 1.4rem; color: var(--text-mid); max-width: 680px; line-height: 1.75; }
+
+  /* CTA + footer */
+  .cta .h2 { max-width: 16ch; }
+  .mail { margin-top: 1.25rem; font-size: 0.9rem; color: rgba(255,255,255,0.55); max-width: 560px; }
+  .mail b { color: var(--white); user-select: all; }
+  /* Footer: zelfde als de homepage */
+  footer {
+    background: var(--black); border-top: 1px solid var(--border-dark);
+    padding: 3.5rem 1.5rem 2rem;
+  }
+  footer a { color: rgba(255,255,255,0.5); text-decoration: none; transition: color 0.2s; font-size: 0.9rem; }
+  footer a:hover { color: #fff; }
+  footer h4 { color: rgba(255,255,255,0.3); font-size: 0.65rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.15em; margin: 0 0 1.25rem; }
+  @media (max-width: 900px) { .footer-grid { grid-template-columns: 1fr 1fr !important; } }
+  @media (max-width: 600px) { .footer-grid { grid-template-columns: 1fr !important; } }
+
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+</style>
+</head>
+<body class="lang-active-nl">
+
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="/">Beyond the Pitch</a>
+    <nav class="nav" aria-label="Hoofdmenu">
+      <a class="nav-link active" href="/experiences/">Experiences</a>
+      <a class="nav-link" href="/clinics/">Clinics</a>
+      <a class="nav-link" href="/about/"><span class="lang-en">About</span><span class="lang-nl">Over ons</span></a>
+      <a class="nav-link" href="/contact/">Contact</a>
+      <div class="lang-toggle">
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="nl">NL</button>
+      </div>
+    </nav>
+    <button class="hamburger" id="menuToggle" type="button" aria-label="Menu openen" aria-controls="mobileMenuPanel" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-overlay" id="mobileOverlay"></div>
+<nav class="mobile-menu" id="mobileMenuPanel" aria-label="Mobiel menu">
+  <div class="close-row">
+    <button class="hamburger close-btn" id="menuClose" type="button" aria-label="Menu sluiten">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="links">
+    <a class="nav-link active" href="/experiences/">Experiences</a>
+      <a class="nav-link" href="/clinics/">Clinics</a>
+      <a class="nav-link" href="/about/"><span class="lang-en">About</span><span class="lang-nl">Over ons</span></a>
+      <a class="nav-link" href="/contact/">Contact</a>
+      <div class="lang-toggle">
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="nl">NL</button>
+      </div>
+  </div>
+</nav>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <h1>Bayer 04 Leverkusen <em>Matchday Experience</em></h1>
+      <div class="divider"></div>
+      <p class="lead">
+        <span class="lang-en">Not just a ticket. Before kick-off, the club itself tells your group the story behind Bayer 04 Leverkusen. Then you experience the match among the home fans.</span>
+        <span class="lang-nl">Niet alleen een kaartje. Voor de aftrap vertelt de club zelf het verhaal achter Bayer 04 Leverkusen. Daarna beleef je de wedstrijd tussen de thuisfans.</span>
+      </p>
+      <div class="actions">
+        <a class="btn-gold" href="/contact/"><span class="lang-en">Request a quote</span><span class="lang-nl">Vraag een offerte aan</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a class="btn-outline" href="#programma"><span class="lang-en">How does it work?</span><span class="lang-nl">Hoe werkt het?</span></a>
+      </div>
+      <div class="strip">
+        <div><h4><span class="lang-en">Duration</span><span class="lang-nl">Duur</span></h4><p><span class="lang-en">Talk from the club plus the match</span><span class="lang-nl">Praatje van de club plus de wedstrijd</span></p></div>
+        <div><h4><span class="lang-en">Group</span><span class="lang-nl">Groep</span></h4><p><span class="lang-en">Schools, clubs, companies and friends</span><span class="lang-nl">Scholen, clubs, bedrijven en vrienden</span></p></div>
+        <div><h4><span class="lang-en">Where</span><span class="lang-nl">Waar</span></h4><p><span class="lang-en">BayArena, Leverkusen (Germany)</span><span class="lang-nl">BayArena, Leverkusen (Duitsland)</span></p></div>
+        <div><h4><span class="lang-en">Rate</span><span class="lang-nl">Tarief</span></h4><p><span class="lang-en">On request, depending on match and group</span><span class="lang-nl">Op aanvraag, afhankelijk van wedstrijd en groep</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="zone-white">
+    <div class="wrap">
+      <span class="label"><span class="lang-en">The experience</span><span class="lang-nl">De experience</span></span>
+      <h2 class="h2"><span class="lang-en">More than a match</span><span class="lang-nl">Meer dan een wedstrijd</span></h2>
+      <div class="divider"></div>
+      <p class="intro">
+        <span class="lang-en">Many companies sell a ticket and that's it. With us, the club itself tells your group the story behind Bayer 04 Leverkusen beforehand, so the match means much more.</span>
+        <span class="lang-nl">Veel partijen verkopen een kaartje en dat is het. Bij ons vertelt de club vooraf zelf het verhaal achter Bayer 04 Leverkusen, zodat de wedstrijd veel meer betekent.</span>
+      </p>
+      <ul class="included">
+        <li><strong><span class="lang-en">Talk from the club</span><span class="lang-nl">Praatje van de club</span></strong><span class="sub"><span class="lang-en">Bayer 04 Leverkusen tells its own story before kick-off.</span><span class="lang-nl">Bayer 04 Leverkusen vertelt voor de aftrap zijn eigen verhaal.</span></span></li>
+        <li><strong><span class="lang-en">One point of contact</span><span class="lang-nl">Eén aanspreekpunt</span></strong><span class="sub"><span class="lang-en">We arrange everything with the club for you.</span><span class="lang-nl">Wij stemmen alles voor jullie af met de club.</span></span></li>
+        <li><strong><span class="lang-en">The match</span><span class="lang-nl">De wedstrijd</span></strong><span class="sub"><span class="lang-en">The finale, among the home fans.</span><span class="lang-nl">De afsluiter, tussen de thuisfans.</span></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="programma">
+    <div class="wrap">
+      <span class="label"><span class="lang-en">How it works</span><span class="lang-nl">Zo werkt het</span></span>
+      <h2 class="h2"><span class="lang-en">Three steps<br>to the BayArena</span><span class="lang-nl">In drie stappen<br>naar de BayArena</span></h2>
+      <div class="divider"></div>
+      <ol class="steps">
+        <li><h3><span class="lang-en">Choose your match</span><span class="lang-nl">Kies je wedstrijd</span></h3><p><span class="lang-en">Pick one of the available matches. We arrange the rest with the club and send you a quote.</span><span class="lang-nl">Kies een van de beschikbare wedstrijden. Wij regelen de rest met de club en sturen je een offerte.</span></p></li>
+        <li><h3><span class="lang-en">Talk from the club</span><span class="lang-nl">Praatje van de club</span></h3><p><span class="lang-en">Before kick-off, the club tells you about Bayer 04 Leverkusen and the story behind the team.</span><span class="lang-nl">Voor de aftrap vertelt de club over Bayer 04 Leverkusen en het verhaal achter het team.</span></p></li>
+        <li><h3><span class="lang-en">Matchday</span><span class="lang-nl">Matchday</span></h3><p><span class="lang-en">Now that you know the story, you experience the match among the home fans in the BayArena.</span><span class="lang-nl">Nu je het verhaal kent, beleef je de wedstrijd tussen de thuisfans in de BayArena.</span></p></li>
+      </ol>
+
+      <h3 class="matches-title"><span class="lang-en">Available matches</span><span class="lang-nl">Beschikbare wedstrijden</span></h3>
+      <ul class="matches">
+        <li><span class="date"><span class="lang-en">21 January 2027</span><span class="lang-nl">21 januari 2027</span></span><strong>Bayer 04 Leverkusen - Red Bull Salzburg</strong></li>
+        <li><span class="date"><span class="lang-en">24 January 2027</span><span class="lang-nl">24 januari 2027</span></span><strong>Bayer 04 Leverkusen - SV Elversberg</strong></li>
+        <li><span class="date"><span class="lang-en">3 March 2027</span><span class="lang-nl">3 maart 2027</span></span><strong>Bayer 04 Leverkusen - TSG Hoffenheim</strong></li>
+      </ul>
+      <p class="matches-note"><span class="lang-en">More matches will follow in consultation with the club.</span><span class="lang-nl">Meer wedstrijden volgen in overleg met de club.</span></p>
+    </div>
+  </section>
+
+  <section class="zone-white">
+    <div class="wrap">
+      <span class="label">FAQ</span>
+      <h2 class="h2"><span class="lang-en">Common questions</span><span class="lang-nl">Veelgestelde vragen</span></h2>
+      <div class="divider"></div>
+      <div class="faq">
+        <details>
+          <summary><span><span class="lang-en">Who is this experience for?</span><span class="lang-nl">Voor wie is deze experience?</span></span></summary>
+          <p><span class="lang-en">For all kinds of groups: schools, sports clubs, companies and groups of friends.</span><span class="lang-nl">Voor alle soorten groepen: scholen, sportclubs, bedrijven en vriendengroepen.</span></p>
+        </details>
+        <details>
+          <summary><span><span class="lang-en">Which matches are available?</span><span class="lang-nl">Welke wedstrijden zijn mogelijk?</span></span></summary>
+          <p><span class="lang-en">Right now: 21 January 2027 vs Red Bull Salzburg, 24 January 2027 vs SV Elversberg and 3 March 2027 vs TSG Hoffenheim. We agree new matches with the club.</span><span class="lang-nl">Op dit moment: 21 januari 2027 tegen Red Bull Salzburg, 24 januari 2027 tegen SV Elversberg en 3 maart 2027 tegen TSG Hoffenheim. Nieuwe wedstrijden stemmen we af met de club.</span></p>
+        </details>
+        <details>
+          <summary><span><span class="lang-en">What does it cost?</span><span class="lang-nl">Wat kost het?</span></span></summary>
+          <p><span class="lang-en">The price depends on the match, the group size and the age of the participants. You always get a quote tailored to your group.</span><span class="lang-nl">De prijs hangt af van de wedstrijd, de groepsgrootte en de leeftijd van de deelnemers. Je krijgt altijd een offerte op maat.</span></p>
+        </details>
+        <details>
+          <summary><span><span class="lang-en">Do you arrange transport?</span><span class="lang-nl">Regelen jullie ook het vervoer?</span></span></summary>
+          <p><span class="lang-en">No. You arrange your own transport to Leverkusen. We're happy to give tips.</span><span class="lang-nl">Nee. Jullie regelen zelf het vervoer naar Leverkusen. Wij helpen graag met tips.</span></p>
+        </details>
+        <details>
+          <summary><span><span class="lang-en">Do you need details of every participant?</span><span class="lang-nl">Hebben jullie gegevens van alle deelnemers nodig?</span></span></summary>
+          <p><span class="lang-en">No. We arrange everything through one contact person in your group.</span><span class="lang-nl">Nee. We regelen alles via één contactpersoon van de groep.</span></p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap">
+      <span class="label"><span class="lang-en">Ready?</span><span class="lang-nl">Klaar?</span></span>
+      <h2 class="h2"><span class="lang-en">Your group in the BayArena.</span><span class="lang-nl">Met je groep naar de BayArena.</span></h2>
+      <div class="divider"></div>
+      <div class="actions">
+        <a class="btn-gold" href="/contact/"><span class="lang-en">Request a quote</span><span class="lang-nl">Vraag een offerte aan</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+      <p class="mail"><span class="lang-en">Got an email from us? Just reply to it. Or email us directly:</span><span class="lang-nl">Mail van ons gehad? Antwoord dan gewoon op die mail. Of mail direct:</span> <b>info@travelbeyondthepitch.com</b></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+    <div style="max-width:1100px;margin:0 auto;">
+      <div class="footer-grid" style="display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;margin-bottom:3rem;">
+        <div>
+          <a href="/" style="font-size:1.1rem;font-weight:900;color:#fff;text-decoration:none;letter-spacing:-0.02em;display:block;margin-bottom:1rem;">Beyond the Pitch</a>
+          <p style="font-size:0.85rem;color:rgba(255,255,255,0.4);line-height:1.75;margin-bottom:0.75rem;"><span class="lang-en">A cultural sports experience organiser connecting participants with authentic sporting traditions.</span><span class="lang-nl">Een cultureel sportervaringen-organisator die deelnemers verbindt met authentieke sporttradities.</span></p>
+          <p style="font-size:0.72rem;color:rgba(255,255,255,0.2);line-height:1.6;">Beyond the Pitch VOF · KvK 42039940 · Muntelbolwerk 9 A, 5213 SZ 's-Hertogenbosch</p>
+        </div>
+        <div>
+          <h4><span class="lang-en">Experiences</span><span class="lang-nl">Experiences</span></h4>
+          <div style="display:flex;flex-direction:column;gap:0.75rem;">
+            <a href="/gaelic-games/">The Gaelic Games Experience</a>
+            <a href="/prague/"><span class="lang-en">The Ice Hockey Experience</span><span class="lang-nl">The Ice Hockey Experience</span></a>
+            <a href="/clinics/">The Gaelic Football Clinic</a>
+            <a href="/experiences/"><span class="lang-en">All experiences</span><span class="lang-nl">Alle experiences</span></a>
+          </div>
+        </div>
+        <div>
+          <h4><span class="lang-en">Company</span><span class="lang-nl">Bedrijf</span></h4>
+          <div style="display:flex;flex-direction:column;gap:0.75rem;">
+            <a href="/about/"><span class="lang-en">About</span><span class="lang-nl">Over ons</span></a>
+            <a href="/blogs/"><span class="lang-en">Stories</span><span class="lang-nl">Verhalen</span></a>
+            <a href="/contact/">Contact</a>
+            <a href="/faq/">FAQ</a>
+          </div>
+        </div>
+        <div>
+          <h4><span class="lang-en">Follow</span><span class="lang-nl">Volg ons</span></h4>
+          <div style="display:flex;gap:0.75rem;margin-bottom:1.5rem;">
+            <a href="https://www.instagram.com/travelbeyondthepitch/" target="_blank" rel="noopener" style="width:36px;height:36px;background:var(--dark-panel);border:1px solid var(--border-dark);border-radius:8px;display:flex;align-items:center;justify-content:center;">
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="https://www.tiktok.com/@travelbeyondthepitch" target="_blank" rel="noopener" style="width:36px;height:36px;background:var(--dark-panel);border:1px solid var(--border-dark);border-radius:8px;display:flex;align-items:center;justify-content:center;">
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 448 512"><path d="M448 209.91a210.06 210.06 0 0 1-122.77-39.25V349.38A162.55 162.55 0 1 1 185 188.31V278.2a74.62 74.62 0 1 0 52.23 71.18V0l88 0a121.18 121.18 0 0 0 1.86 22.17A122.18 122.18 0 0 0 381 102.39a121.43 121.43 0 0 0 67 20.14Z"/></svg>
+            </a>
+            <a href="https://www.youtube.com/@travelbeyondthepitch" target="_blank" rel="noopener" style="width:36px;height:36px;background:var(--dark-panel);border:1px solid var(--border-dark);border-radius:8px;display:flex;align-items:center;justify-content:center;">
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/></svg>
+            </a>
+          </div>
+          <p style="font-size:0.78rem;color:rgba(255,255,255,0.3);line-height:1.6;">info@travelbeyondthepitch.com</p>
+          <p style="font-size:0.7rem;color:rgba(255,255,255,0.15);margin-top:0.5rem;"><span class="lang-en">Based in the Netherlands.</span><span class="lang-nl">Gevestigd in Nederland.</span></p>
+        </div>
+      </div>
+      <div style="padding-top:2rem;border-top:1px solid var(--border-dark);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;">
+        <p style="font-size:0.75rem;color:rgba(255,255,255,0.2);"><span class="lang-en">© 2026 Beyond the Pitch. All rights reserved.</span><span class="lang-nl">© 2026 Beyond the Pitch. Alle rechten voorbehouden.</span></p>
+        <div style="display:flex;gap:1.5rem;">
+          <a href="/privacy-policy/" style="font-size:0.75rem;"><span class="lang-en">Privacy Policy</span><span class="lang-nl">Privacybeleid</span></a>
+          <a href="/terms-&-conditions/" style="font-size:0.75rem;"><span class="lang-en">Terms of Service</span><span class="lang-nl">Algemene voorwaarden</span></a>
+          <a href="/refund-cancellation-policy/" style="font-size:0.75rem;"><span class="lang-en">Refund & cancellation policy</span><span class="lang-nl">Restitutie- en annuleringsbeleid</span></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+<script>
+  // ── Mobiel menu ──
+  (function () {
+    const toggle = document.getElementById('menuToggle');
+    const close = document.getElementById('menuClose');
+    const panel = document.getElementById('mobileMenuPanel');
+    const overlay = document.getElementById('mobileOverlay');
+    function openMenu() { panel.classList.add('active'); overlay.classList.add('active'); toggle.setAttribute('aria-expanded', 'true'); document.body.style.overflow = 'hidden'; }
+    function closeMenu() { panel.classList.remove('active'); overlay.classList.remove('active'); toggle.setAttribute('aria-expanded', 'false'); document.body.style.overflow = ''; }
+    toggle.addEventListener('click', openMenu);
+    close.addEventListener('click', closeMenu);
+    overlay.addEventListener('click', closeMenu);
+    panel.querySelectorAll('.nav-link').forEach(function (l) { l.addEventListener('click', closeMenu); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); });
+  })();
+
+  // ── Taalknop: zelfde opslag (btp_lang_v2) als de rest van de site ──
+  (function () {
+    function setLang(lang) {
+      document.body.classList.toggle('lang-active-nl', lang === 'nl');
+      document.documentElement.lang = lang;
+      document.querySelectorAll('.lang-btn').forEach(function (b) { b.classList.toggle('active', b.dataset.lang === lang); });
+      try { localStorage.setItem('btp_lang_v2', lang); } catch (e) {}
+    }
+    document.querySelectorAll('.lang-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () { setLang(btn.dataset.lang); });
+    });
+    var initial = 'nl';
+    try { if (localStorage.getItem('btp_lang_v2') === 'en') initial = 'en'; } catch (e) {}
+    setLang(initial);
+  })();
+
+  // ── Analytics: klik op offerteknop meten ──
+  document.querySelectorAll('.btn-gold').forEach(function (b) {
+    b.addEventListener('click', function () { if (typeof gtag === 'function') gtag('event', 'quote_click', { event_category: 'bayer_leverkusen' }); });
+  });
+</script>
+</body>
+</html>
